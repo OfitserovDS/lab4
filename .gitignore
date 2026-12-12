@@ -1,0 +1,10 @@
+*.o
+*.a
+*.so
+.build/
+kernel.elf
+kernel8.img
+kernel-*.elf
+kernel.list
+kernel.map
+qemu.log
